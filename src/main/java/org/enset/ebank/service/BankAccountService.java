@@ -34,4 +34,6 @@ public interface BankAccountService {
     List<OperationAccountDto> accountHistory(String accountId) throws BankAccountNotFoundException;
 
     AccountHistoryDto getAccountHistory(String accountId, int page, int size) throws BankAccountNotFoundException;
+
+    List<CustomerDto> searchCustomers(String keyword);
 }

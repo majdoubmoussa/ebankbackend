@@ -4,12 +4,14 @@ import lombok.AllArgsConstructor;
 import org.enset.ebank.dto.CreditDto;
 import org.enset.ebank.exception.BankAccountNotFoundException;
 import org.enset.ebank.service.BankAccountService;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @AllArgsConstructor
+@CrossOrigin("*")
 public class OperationRestController {
     private BankAccountService bankAccountService;
 
